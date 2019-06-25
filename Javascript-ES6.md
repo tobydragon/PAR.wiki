@@ -1,2 +1,4 @@
  - **Scope**, pay particular attention to var and let: 
     - https://www.tutorialspoint.com/es6/es6_variables.htm
+ - **Events**:
+    - https://www.tutorialspoint.com/es6/es6_events.htm
