@@ -9,6 +9,6 @@
 ## Google Cloud
 * [Server Hosting for Small Buisinesses](https://cloud.google.com/solutions/smb/web-hosting/)
 
-#Containerization
+# Containerization
 ## Docker
 * [What is a Docker Container?](https://www.docker.com/resources/what-container)
