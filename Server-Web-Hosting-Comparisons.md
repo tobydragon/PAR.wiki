@@ -19,4 +19,4 @@
 
 ## Kubernetes Container Orchestration
 * [Kubernetes.io](https://kubernetes.io/)
-* Pacakge used by Docker for coordinating containers of an organization, might not be relevant to PAR, yet still beneficial to know
+* Package used by Docker for coordinating containers of an organization, might not be relevant to PAR, yet still beneficial to know
