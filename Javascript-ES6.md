@@ -2,3 +2,6 @@
     - https://www.tutorialspoint.com/es6/es6_variables.htm
  - **Events**:
     - https://www.tutorialspoint.com/es6/es6_events.htm
+ - ** Unit testing DOM manipulation**:
+  - https://christosmonogios.com/2016/09/08/How-To-Test-The-HTML-Elements-And-Their-DOM-Properties-When-Using-The-Jasmine-Framework/
+  - https://dev.to/aurelkurtula/unit-testing-with-jasmine-the-very-basics-74k
