@@ -1,1 +1,2 @@
-https://www.tutorialspoint.com/hibernate/hibernate_quick_guide.htm
+ - https://www.javaguides.net/p/hibernate-tutorial.html
+ - https://www.tutorialspoint.com/hibernate/hibernate_quick_guide.htm
