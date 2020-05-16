@@ -1,3 +1,4 @@
+### [Getting image task through the server](https://drive.google.com/file/d/1ktXrSLdYQbKIgP6KEvRfoGvxlbOAljhk/view?usp=sharing)
 
 ### [System Sequence Diagram](https://drive.google.com/file/d/1ZpLw_vbLu6KnSWsBCviQYmpIlEqpbHq-/view)
 
